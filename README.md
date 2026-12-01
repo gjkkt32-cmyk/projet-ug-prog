@@ -1,1 +1,1 @@
-# projet-ug-prog
+# ug-prog
